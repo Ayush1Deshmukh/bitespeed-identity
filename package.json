@@ -1,0 +1,35 @@
+{
+  "name": "bitespeed-identity",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "npx prisma generate && tsc",
+    "start": "node index.js",
+    "dev": "ts-node index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ayush1Deshmukh/bitespeed-identity.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Ayush1Deshmukh/bitespeed-identity/issues"
+  },
+  "homepage": "https://github.com/Ayush1Deshmukh/bitespeed-identity#readme",
+  "dependencies": {
+    "@prisma/client": "^6.4.1",
+    "body-parser": "^2.2.2",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.3.2",
+    "prisma": "^6.4.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
